@@ -39,6 +39,7 @@ If you modify a task or CTF name multiple times in a row, the sync to Discord ca
 #### Available commands
 
 - `/link [token]`: link you Discord account with your CTFNote account through the CTFNote token found in your profile.
+- `/register`: creates a CTFNote account and links your Discord account to it in one go.
 - `/create`: create Discord categories, channels and roles for any upcoming / active CTF.
 - `/archive`: convert the messages in the channels of a CTF to a task to be stored permanently in CTFNote.
 - `/delete`: remove the Discord categories, channels and roles for a CTF.
@@ -49,7 +50,7 @@ If you modify a task or CTF name multiple times in a row, the sync to Discord ca
   Solving can only be done once and flags cannot be removed/overridden through Discord.
 
 The `/create`, `/archive` and `/delete` commands are only accessible when you have Discord administrator rights (not related to the CTFNote administrator rights).
-`/start`, `/stop` and `/solve` are only accessible to users who have `/link`ed their Discord account.
+`/start`, `/stop` and `/solve` are only accessible to users who have linked their Discord account.
 
 The bot will automatically create more categories when you hit the 50 Discord channel limit, so you can have an almost infinite amount of tasks per CTF.
 It is your own responsibility to stay below the Discord server channel limit, which is 500 at the moment of writing (categories count as channels).
