@@ -8,7 +8,7 @@ CTFNote is a collaborative tool aiming to help CTF teams to organise their work.
 
 [![Screenshot of the task list](screenshots/task_small.webp)](screenshots/task.png)
 
-### Migration
+## Migration
 
 If you already have an instance of CTFNote in a previous version and wish to
 upgrade, you should follow the guide at [Migration.md](Migration.md).
@@ -18,7 +18,7 @@ upgrade, you should follow the guide at [Migration.md](Migration.md).
 The configuration can be changed in the `.env` file. This file contains
 environment variables for the containers.
 
-The value of every variables are explained in this file.
+The value of every variable is explained in [Configuration](Configuration.md)
 
 ## Contributing
 
